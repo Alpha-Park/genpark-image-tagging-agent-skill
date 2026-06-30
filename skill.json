@@ -1,0 +1,17 @@
+﻿{
+    "version":  "1.0.0",
+    "name":  "genpark-image-tagging-agent-skill",
+    "outputs":  {
+                    "result_val":  {
+                                       "type":  "string"
+                                   }
+                },
+    "description":  "GenPark image tagging and metadata generation agent skill.",
+    "inputs":  {
+                   "input_val":  {
+                                     "type":  "string"
+                                 }
+               },
+    "author":  "alphaparkinc",
+    "prompt":  "Coordinate genpark-image-tagging-agent-skill operations using the input configurations."
+}
